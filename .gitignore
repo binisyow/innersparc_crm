@@ -1,0 +1,4 @@
+/apps-script-build/
+.env
+.env.*
+!.env.example
